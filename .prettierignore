@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+.git-backups
+package-lock.json
+**/*.md
+LICENSE

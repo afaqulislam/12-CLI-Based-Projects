@@ -1,0 +1,73 @@
+{
+  "name": "aui-cli-oop-bank-app",
+  "version": "2.0.0",
+  "description": "An object-oriented bank app with customer accounts, deposits (including a service fee), withdrawals, balances and transaction history. Run it with: npx aui-cli-oop-bank-app",
+  "keywords": [
+    "cli",
+    "command-line",
+    "typescript",
+    "nodejs",
+    "inquirer",
+    "portfolio",
+    "afaq-ul-islam",
+    "oop",
+    "bank",
+    "banking",
+    "finance"
+  ],
+  "homepage": "https://github.com/afaqulislam/12-CLI-Based-Projects/tree/main/CLI%20OOP%20My%20Bank",
+  "bugs": {
+    "url": "https://github.com/afaqulislam/12-CLI-Based-Projects/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afaqulislam/12-CLI-Based-Projects.git",
+    "directory": "CLI OOP My Bank"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Afaq Ul Islam",
+    "url": "https://github.com/afaqulislam"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "prepublishOnly": "npm run clean && npm run build && npm test"
+  },
+  "dependencies": {
+    "inquirer": "^9.2.16"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

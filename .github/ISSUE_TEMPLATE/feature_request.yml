@@ -1,0 +1,48 @@
+name: Feature request
+description: Suggest an idea for a project or the repository
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project?
+      options:
+        - CLI Simple Calculator
+        - CLI Word Counter
+        - CLI Currency Converter Project
+        - CLI ATM Machine
+        - CLI Number Gassing Game
+        - CLI Countdown Timer
+        - CLI Quiz System
+        - CLI ToDo List
+        - CLI Student Managment System
+        - CLI Object Oriented Programming
+        - CLI OOP My Bank
+        - CLI Adventure Game
+        - Repository tooling / CI
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem would this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I am willing to open a pull request for this

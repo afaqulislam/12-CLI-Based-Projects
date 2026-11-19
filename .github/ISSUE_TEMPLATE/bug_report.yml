@@ -1,0 +1,73 @@
+name: Bug report
+description: Report a problem with one of the CLI applications
+title: "[Bug]: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please search existing issues first.
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project?
+      options:
+        - CLI Simple Calculator
+        - CLI Word Counter
+        - CLI Currency Converter Project
+        - CLI ATM Machine
+        - CLI Number Gassing Game
+        - CLI Countdown Timer
+        - CLI Quiz System
+        - CLI ToDo List
+        - CLI Student Managment System
+        - CLI Object Oriented Programming
+        - CLI OOP My Bank
+        - CLI Adventure Game
+        - Repository tooling / CI
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Package version or commit SHA
+      placeholder: "2.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `npx aui-cli-...`
+        2. Choose ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node version, terminal
+      placeholder: "Windows 11, Node 22.12.0, Windows Terminal"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      render: shell
