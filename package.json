@@ -19,6 +19,7 @@
     "typecheck": "node scripts/run-all.mjs typecheck",
     "test": "node scripts/run-all.mjs test",
     "verify": "node scripts/run-all.mjs verify",
+    "publish:all": "node scripts/publish-all.mjs",
     "ci": "node scripts/ci.mjs"
   },
   "devDependencies": {

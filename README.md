@@ -116,6 +116,7 @@ Every project is an independent npm package with the same conventions:
 | `npm run format` | Prettier write |
 | `npm run format:check` | Prettier check (used in CI) |
 | `npm run ci` | Install, build, typecheck, and test each project (CI entry point) |
+| `npm run publish:all` | Publish all 12 packages (run `npm login` first) |
 
 Inside any project, the standard scripts are `build`, `start`, `dev`, `test`,
 `test:watch`, `typecheck`, and `clean`.
@@ -175,16 +176,17 @@ See [CHANGELOG.md](CHANGELOG.md) for details.
 
 ## Publishing
 
-Each package is published independently:
+Each package is published independently. After `npm login`, publish everything
+from the root:
 
 ```bash
 npm login
-cd "CLI Simple Calculator"
-npm publish
+npm run publish:all
 ```
 
-`prepublishOnly` builds the package before publishing. Packages are public and
-scoped by package name; no access flag is required.
+To publish one package, run `npm publish` inside its folder. `prepublishOnly`
+builds and tests the package first. Packages are public; no access flag is
+required.
 
 ## Contributing
 
