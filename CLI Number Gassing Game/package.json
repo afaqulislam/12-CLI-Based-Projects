@@ -30,15 +30,9 @@
     "url": "https://github.com/afaqulislam"
   },
   "type": "module",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
-    }
+  "bin": {
+    "number-gassing-game-cli-aui": "dist/index.js"
   },
-  "bin": "dist/index.js",
   "files": [
     "dist",
     "README.md",

@@ -18,7 +18,7 @@ packages.
 - Strict compiler configuration (`strict`, `noUncheckedIndexedAccess`,
   `exactOptionalPropertyTypes`, `noImplicitOverride`,
   `noFallthroughCasesInSwitch`).
-- ESM builds with declaration files in `dist/` and npm-ready package metadata.
+- ESM builds with source maps in `dist/` and npm-ready package metadata.
 - Root tooling: ESLint flat config, Prettier, shared scripts, and a Node 20/22/24
   CI matrix.
 - Documentation: root README, per-project READMEs, contributing guide, code of

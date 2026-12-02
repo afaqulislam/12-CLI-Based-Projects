@@ -41,7 +41,7 @@ error handling, and reproducible tooling.
 - **Real tests** — Vitest suites covering success paths, edge cases, and error
   handling. Time and randomness are injected, so tests are deterministic.
 - **Consistent tooling** — shared compiler options, build scripts, `dist/`
-  output, declaration files, and npm-ready package metadata.
+  output with source maps, and npm-ready package metadata.
 - **Safety first** — validated prompts, typed errors, no silent failures, no
   unhandled promise rejections.
 - **CI** — linting, formatting checks, and the full build/typecheck/test matrix
@@ -101,7 +101,7 @@ Every project is an independent npm package with the same conventions:
 - `src/index.ts` — prompt handling, output formatting, error presentation.
 - `src/<domain>.ts` — framework-free logic that can be imported and tested.
 - `test/<domain>.test.ts` — Vitest coverage of the domain module.
-- `dist/` — compiled ESM output plus `.d.ts` declarations (generated).
+- `dist/` — compiled ESM output and source maps (generated).
 
 ## Root scripts
 
@@ -148,7 +148,7 @@ messages, then exit cleanly on `Ctrl+C`.
 magic values or exiting the process.
 
 **Modern ESM.** Packages are `"type": "module"`, compiled with `NodeNext`
-resolution, and published with declaration files for consumers.
+resolution, and ship source maps for debugging.
 
 ## What changed in 2.0.0
 
