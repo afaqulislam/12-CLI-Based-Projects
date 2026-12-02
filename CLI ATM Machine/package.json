@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-atm-machine",
+  "name": "atm-machine-cli-aui",
   "version": "2.0.0",
-  "description": "A console ATM simulator with PIN authentication, withdrawals, fast cash and balance enquiries, protected against overdrawing. Run it with: npx aui-cli-atm-machine",
+  "description": "A console ATM simulator with PIN authentication, withdrawals, fast cash and balance enquiries, protected against overdrawing. Run it with: npx atm-machine-cli-aui",
   "keywords": [
     "cli",
     "command-line",

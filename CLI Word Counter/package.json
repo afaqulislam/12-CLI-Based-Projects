@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-word-counter",
+  "name": "word-counter-cli-aui",
   "version": "2.0.0",
-  "description": "A text analytics tool that reports words, characters, sentences, lines and estimated reading time. Run it with: npx aui-cli-word-counter",
+  "description": "A text analytics tool that reports words, characters, sentences, lines and estimated reading time. Run it with: npx word-counter-cli-aui",
   "keywords": [
     "cli",
     "command-line",

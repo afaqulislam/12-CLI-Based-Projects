@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-student-management-system",
+  "name": "student-management-system-cli-aui",
   "version": "2.0.0",
-  "description": "A student management system with a course catalogue, enrollment, fee payment, unique student IDs and status lookup. Run it with: npx aui-cli-student-management-system",
+  "description": "A student management system with a course catalogue, enrollment, fee payment, unique student IDs and status lookup. Run it with: npx student-management-system-cli-aui",
   "keywords": [
     "cli",
     "command-line",

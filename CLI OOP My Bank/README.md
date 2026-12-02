@@ -1,8 +1,8 @@
 # OOP Bank
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-oop-bank-app?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-oop-bank-app)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-oop-bank-app?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-oop-bank-app)
-[![Node.js](https://img.shields.io/node/v/aui-cli-oop-bank-app?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/oop-bank-app-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/oop-bank-app-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/oop-bank-app-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/oop-bank-app-cli-aui)
+[![Node.js](https://img.shields.io/node/v/oop-bank-app-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-oop-bank-app
+npx oop-bank-app-cli-aui
 ```
 
 ```text
-$ npx aui-cli-oop-bank-app
+$ npx oop-bank-app-cli-aui
 ? Enter your account number: 1001
 ? Select an operation: Deposit
 ? Enter the amount to deposit: 250
@@ -38,15 +38,15 @@ New balance: $749.00
 ### Install globally
 
 ```bash
-npm install -g aui-cli-oop-bank-app
-aui-cli-oop-bank-app
+npm install -g oop-bank-app-cli-aui
+oop-bank-app-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-oop-bank-app
-npx aui-cli-oop-bank-app
+npm install oop-bank-app-cli-aui
+npx oop-bank-app-cli-aui
 ```
 
 ## Usage

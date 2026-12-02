@@ -19,18 +19,18 @@ error handling, and reproducible tooling.
 
 | #  | Project | Package | Highlights |
 | -- | ------- | ------- | ---------- |
-| 1  | [Simple Calculator](CLI%20Simple%20Calculator) | [`aui-cli-simple-calculator`](https://www.npmjs.com/package/aui-cli-simple-calculator) | Add, subtract, multiply, divide, modulo; guards for non-finite input and division by zero |
-| 2  | [Word Counter](CLI%20Word%20Counter) | [`aui-cli-word-counter`](https://www.npmjs.com/package/aui-cli-word-counter) | Words, characters, sentences, and reading time with configurable words-per-minute |
-| 3  | [Currency Converter](CLI%20Currency%20Converter%20Project) | [`aui-cli-currency-converter`](https://www.npmjs.com/package/aui-cli-currency-converter) | USD, EUR, GBP, INR, PKR with conversions routed through a USD base rate |
-| 4  | [ATM Machine](CLI%20ATM%20Machine) | [`aui-cli-atm-machine`](https://www.npmjs.com/package/aui-cli-atm-machine) | Four-digit PIN, deposits, withdrawals, fast cash, and transaction receipts |
-| 5  | [Number Guessing Game](CLI%20Number%20Gassing%20Game) | [`aui-cli-number-gassing-game`](https://www.npmjs.com/package/aui-cli-number-gassing-game) | Low/high/correct feedback, attempt tracking, injectable RNG for tests |
-| 6  | [Countdown Timer](CLI%20Countdown%20Timer) | [`aui-cli-countdown-timer`](https://www.npmjs.com/package/aui-cli-countdown-timer) | MM:SS countdown with validation, progress ticks, and clean cancellation |
-| 7  | [Quiz System](CLI%20Quiz%20System) | [`aui-cli-quiz-system`](https://www.npmjs.com/package/aui-cli-quiz-system) | TypeScript multiple-choice questions, scoring, and an answer review |
-| 8  | [ToDo List](CLI%20ToDo%20List) | [`aui-cli-todo-list`](https://www.npmjs.com/package/aui-cli-todo-list) | Persistent JSON storage with atomic writes, add/complete/remove, filters |
-| 9  | [Student Management](CLI%20Student%20Managment%20System) | [`aui-cli-student-management-system`](https://www.npmjs.com/package/aui-cli-student-management-system) | Course enrollment, fee collection, and balance tracking with exact payments |
-| 10 | [OOP Campus](CLI%20Object%20Oriented%20Programming) | [`aui-cli-object-oriented-programming`](https://www.npmjs.com/package/aui-cli-object-oriented-programming) | Class-based student registry with duplicate detection and case-insensitive lookup |
-| 11 | [OOP My Bank](CLI%20OOP%20My%20Bank) | [`aui-cli-oop-bank-app`](https://www.npmjs.com/package/aui-cli-oop-bank-app) | Accounts, deposits with service fees, withdrawals, history, multiple customers |
-| 12 | [Adventure Game](CLI%20Adventure%20Game) | [`aui-cli-adventure-game`](https://www.npmjs.com/package/aui-cli-adventure-game) | Turn-based combat, three enemies, attack/heal/flee, deterministic tests |
+| 1  | [Simple Calculator](CLI%20Simple%20Calculator) | [`simple-calculator-cli-aui`](https://www.npmjs.com/package/simple-calculator-cli-aui) | Add, subtract, multiply, divide, modulo; guards for non-finite input and division by zero |
+| 2  | [Word Counter](CLI%20Word%20Counter) | [`word-counter-cli-aui`](https://www.npmjs.com/package/word-counter-cli-aui) | Words, characters, sentences, and reading time with configurable words-per-minute |
+| 3  | [Currency Converter](CLI%20Currency%20Converter%20Project) | [`currency-converter-cli-aui`](https://www.npmjs.com/package/currency-converter-cli-aui) | USD, EUR, GBP, INR, PKR with conversions routed through a USD base rate |
+| 4  | [ATM Machine](CLI%20ATM%20Machine) | [`atm-machine-cli-aui`](https://www.npmjs.com/package/atm-machine-cli-aui) | Four-digit PIN, deposits, withdrawals, fast cash, and transaction receipts |
+| 5  | [Number Guessing Game](CLI%20Number%20Gassing%20Game) | [`number-gassing-game-cli-aui`](https://www.npmjs.com/package/number-gassing-game-cli-aui) | Low/high/correct feedback, attempt tracking, injectable RNG for tests |
+| 6  | [Countdown Timer](CLI%20Countdown%20Timer) | [`countdown-timer-cli-aui`](https://www.npmjs.com/package/countdown-timer-cli-aui) | MM:SS countdown with validation, progress ticks, and clean cancellation |
+| 7  | [Quiz System](CLI%20Quiz%20System) | [`quiz-system-cli-aui`](https://www.npmjs.com/package/quiz-system-cli-aui) | TypeScript multiple-choice questions, scoring, and an answer review |
+| 8  | [ToDo List](CLI%20ToDo%20List) | [`todo-list-cli-aui`](https://www.npmjs.com/package/todo-list-cli-aui) | Persistent JSON storage with atomic writes, add/complete/remove, filters |
+| 9  | [Student Management](CLI%20Student%20Managment%20System) | [`student-management-system-cli-aui`](https://www.npmjs.com/package/student-management-system-cli-aui) | Course enrollment, fee collection, and balance tracking with exact payments |
+| 10 | [OOP Campus](CLI%20Object%20Oriented%20Programming) | [`object-oriented-programming-cli-aui`](https://www.npmjs.com/package/object-oriented-programming-cli-aui) | Class-based student registry with duplicate detection and case-insensitive lookup |
+| 11 | [OOP My Bank](CLI%20OOP%20My%20Bank) | [`oop-bank-app-cli-aui`](https://www.npmjs.com/package/oop-bank-app-cli-aui) | Accounts, deposits with service fees, withdrawals, history, multiple customers |
+| 12 | [Adventure Game](CLI%20Adventure%20Game) | [`adventure-game-cli-aui`](https://www.npmjs.com/package/adventure-game-cli-aui) | Turn-based combat, three enemies, attack/heal/flee, deterministic tests |
 
 ## Highlights
 
@@ -70,7 +70,7 @@ npm start
 Or, once the packages are published:
 
 ```bash
-npx aui-cli-word-counter
+npx word-counter-cli-aui
 ```
 
 ## Repository layout
@@ -184,7 +184,7 @@ npm publish
 ```
 
 `prepublishOnly` builds the package before publishing. Packages are public and
-scoped by name only (`aui-cli-*`), so no access flag is required.
+scoped by package name; no access flag is required.
 
 ## Contributing
 

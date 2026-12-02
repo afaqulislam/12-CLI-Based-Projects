@@ -1,8 +1,8 @@
 # Number Guessing Game
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-number-gassing-game?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-number-gassing-game)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-number-gassing-game?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-number-gassing-game)
-[![Node.js](https://img.shields.io/node/v/aui-cli-number-gassing-game?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/number-gassing-game-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/number-gassing-game-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/number-gassing-game-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/number-gassing-game-cli-aui)
+[![Node.js](https://img.shields.io/node/v/number-gassing-game-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-number-gassing-game
+npx number-gassing-game-cli-aui
 ```
 
 ```text
-$ npx aui-cli-number-gassing-game
+$ npx number-gassing-game-cli-aui
 ? Please guess a number between 1-10: 5
 Too low. You have 4 attempt(s) left.
 ? Please guess a number between 1-10: 7
@@ -37,15 +37,15 @@ Congratulations! You guessed the number 7.
 ### Install globally
 
 ```bash
-npm install -g aui-cli-number-gassing-game
-aui-cli-number-gassing-game
+npm install -g number-gassing-game-cli-aui
+number-gassing-game-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-number-gassing-game
-npx aui-cli-number-gassing-game
+npm install number-gassing-game-cli-aui
+npx number-gassing-game-cli-aui
 ```
 
 ## Usage

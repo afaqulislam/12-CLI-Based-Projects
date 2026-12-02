@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-quiz-system",
+  "name": "quiz-system-cli-aui",
   "version": "2.0.0",
-  "description": "A TypeScript quiz app with a scalable question bank, per-question review and a scored summary. Run it with: npx aui-cli-quiz-system",
+  "description": "A TypeScript quiz app with a scalable question bank, per-question review and a scored summary. Run it with: npx quiz-system-cli-aui",
   "keywords": [
     "cli",
     "command-line",

@@ -1,8 +1,8 @@
 # Student Management System
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-student-management-system?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-student-management-system)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-student-management-system?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-student-management-system)
-[![Node.js](https://img.shields.io/node/v/aui-cli-student-management-system?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/student-management-system-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/student-management-system-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/student-management-system-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/student-management-system-cli-aui)
+[![Node.js](https://img.shields.io/node/v/student-management-system-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-student-management-system
+npx student-management-system-cli-aui
 ```
 
 ```text
-$ npx aui-cli-student-management-system
+$ npx student-management-system-cli-aui
 ? Choose an action: Enroll a student
 ? Student name: Afaq
 ? Select a course: JS (Rs. 4,000)
@@ -42,15 +42,15 @@ Balance:   Rs. 4,000
 ### Install globally
 
 ```bash
-npm install -g aui-cli-student-management-system
-aui-cli-student-management-system
+npm install -g student-management-system-cli-aui
+student-management-system-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-student-management-system
-npx aui-cli-student-management-system
+npm install student-management-system-cli-aui
+npx student-management-system-cli-aui
 ```
 
 ## Usage

@@ -1,8 +1,8 @@
 # Countdown Timer
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-countdown-timer?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-countdown-timer)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-countdown-timer?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-countdown-timer)
-[![Node.js](https://img.shields.io/node/v/aui-cli-countdown-timer?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/countdown-timer-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/countdown-timer-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/countdown-timer-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/countdown-timer-cli-aui)
+[![Node.js](https://img.shields.io/node/v/countdown-timer-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-countdown-timer
+npx countdown-timer-cli-aui
 ```
 
 ```text
-$ npx aui-cli-countdown-timer
+$ npx countdown-timer-cli-aui
 ? Please enter the amount of seconds: 5
 Starting countdown...
 00:05
@@ -41,15 +41,15 @@ Time's up! Goodbye!
 ### Install globally
 
 ```bash
-npm install -g aui-cli-countdown-timer
-aui-cli-countdown-timer
+npm install -g countdown-timer-cli-aui
+countdown-timer-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-countdown-timer
-npx aui-cli-countdown-timer
+npm install countdown-timer-cli-aui
+npx countdown-timer-cli-aui
 ```
 
 ## Usage

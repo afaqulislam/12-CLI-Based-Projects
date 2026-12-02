@@ -5,13 +5,13 @@ import inquirer from "inquirer";
 import { TodoError, TodoStore, type Todo } from "./todo.js";
 
 function defaultStoragePath(): string {
-  const override = process.env["AUI_TODO_FILE"];
+  const override = process.env["TODO_LIST_CLI_AUI_FILE"];
 
   if (override !== undefined && override.trim() !== "") {
     return override;
   }
 
-  return path.join(os.homedir(), ".aui-cli-todo", "todos.json");
+  return path.join(os.homedir(), ".todo-list-cli-aui", "todos.json");
 }
 
 function printTasks(todos: readonly Todo[]): void {

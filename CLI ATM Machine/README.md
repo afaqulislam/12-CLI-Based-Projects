@@ -1,8 +1,8 @@
 # ATM Machine
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-atm-machine?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-atm-machine)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-atm-machine?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-atm-machine)
-[![Node.js](https://img.shields.io/node/v/aui-cli-atm-machine?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/atm-machine-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/atm-machine-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/atm-machine-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/atm-machine-cli-aui)
+[![Node.js](https://img.shields.io/node/v/atm-machine-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-atm-machine
+npx atm-machine-cli-aui
 ```
 
 ```text
-$ npx aui-cli-atm-machine
+$ npx atm-machine-cli-aui
 ? Enter your 4-digit PIN: ****
 ? Please select an option: Withdraw
 ? Enter the amount to withdraw: 5000
@@ -38,15 +38,15 @@ Remaining balance: $95000.00
 ### Install globally
 
 ```bash
-npm install -g aui-cli-atm-machine
-aui-cli-atm-machine
+npm install -g atm-machine-cli-aui
+atm-machine-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-atm-machine
-npx aui-cli-atm-machine
+npm install atm-machine-cli-aui
+npx atm-machine-cli-aui
 ```
 
 ## Usage

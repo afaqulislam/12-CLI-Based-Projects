@@ -9,7 +9,7 @@ const REPO = "https://github.com/afaqulislam/12-CLI-Based-Projects";
 const projects = [
   {
     folder: "CLI Adventure Game",
-    pkg: "aui-cli-adventure-game",
+    pkg: "adventure-game-cli-aui",
     title: "Adventure Game",
     domain: "game",
     summary:
@@ -22,7 +22,7 @@ const projects = [
     ],
     keywords: ["adventure", "game", "rpg", "terminal-game"],
     demo: [
-      "$ npx aui-cli-adventure-game",
+      "$ npx adventure-game-cli-aui",
       "? Enter your hero's name: Afaq",
       "? Choose your enemy: Skeleton — a rattling skeleton (60 HP, 15 damage)",
       "? What will you do? Attack",
@@ -33,7 +33,7 @@ const projects = [
   },
   {
     folder: "CLI ATM Machine",
-    pkg: "aui-cli-atm-machine",
+    pkg: "atm-machine-cli-aui",
     title: "ATM Machine",
     domain: "atm",
     summary:
@@ -46,7 +46,7 @@ const projects = [
     ],
     keywords: ["atm", "banking", "simulator", "finance"],
     demo: [
-      "$ npx aui-cli-atm-machine",
+      "$ npx atm-machine-cli-aui",
       "? Enter your 4-digit PIN: ****",
       "? Please select an option: Withdraw",
       "? Enter the amount to withdraw: 5000",
@@ -56,7 +56,7 @@ const projects = [
   },
   {
     folder: "CLI Countdown Timer",
-    pkg: "aui-cli-countdown-timer",
+    pkg: "countdown-timer-cli-aui",
     title: "Countdown Timer",
     domain: "countdown",
     summary:
@@ -69,7 +69,7 @@ const projects = [
     ],
     keywords: ["timer", "countdown", "stopwatch", "productivity"],
     demo: [
-      "$ npx aui-cli-countdown-timer",
+      "$ npx countdown-timer-cli-aui",
       "? Please enter the amount of seconds: 5",
       "Starting countdown...",
       "00:05",
@@ -82,7 +82,7 @@ const projects = [
   },
   {
     folder: "CLI Currency Converter Project",
-    pkg: "aui-cli-currency-converter",
+    pkg: "currency-converter-cli-aui",
     title: "Currency Converter",
     domain: "converter",
     summary:
@@ -95,7 +95,7 @@ const projects = [
     ],
     keywords: ["currency", "converter", "exchange-rate", "finance"],
     demo: [
-      "$ npx aui-cli-currency-converter",
+      "$ npx currency-converter-cli-aui",
       "? Convert from: USD",
       "? Convert to: PKR",
       "? Enter the amount: 100",
@@ -105,7 +105,7 @@ const projects = [
   },
   {
     folder: "CLI Number Gassing Game",
-    pkg: "aui-cli-number-gassing-game",
+    pkg: "number-gassing-game-cli-aui",
     title: "Number Guessing Game",
     domain: "game",
     summary:
@@ -118,7 +118,7 @@ const projects = [
     ],
     keywords: ["game", "guessing-game", "numbers", "terminal-game"],
     demo: [
-      "$ npx aui-cli-number-gassing-game",
+      "$ npx number-gassing-game-cli-aui",
       "? Please guess a number between 1-10: 5",
       "Too low. You have 4 attempt(s) left.",
       "? Please guess a number between 1-10: 7",
@@ -127,7 +127,7 @@ const projects = [
   },
   {
     folder: "CLI Object Oriented Programming",
-    pkg: "aui-cli-object-oriented-programming",
+    pkg: "object-oriented-programming-cli-aui",
     title: "OOP Campus",
     domain: "campus",
     summary:
@@ -140,7 +140,7 @@ const projects = [
     ],
     keywords: ["oop", "classes", "education", "campus"],
     demo: [
-      "$ npx aui-cli-object-oriented-programming",
+      "$ npx object-oriented-programming-cli-aui",
       "? Whom would you like to interact with? A student",
       "? Enter the student's name: Afaq",
       "Hello, I am Afaq. Nice to meet you!",
@@ -149,7 +149,7 @@ const projects = [
   },
   {
     folder: "CLI OOP My Bank",
-    pkg: "aui-cli-oop-bank-app",
+    pkg: "oop-bank-app-cli-aui",
     title: "OOP Bank",
     domain: "bank",
     summary:
@@ -162,7 +162,7 @@ const projects = [
     ],
     keywords: ["oop", "bank", "banking", "finance"],
     demo: [
-      "$ npx aui-cli-oop-bank-app",
+      "$ npx oop-bank-app-cli-aui",
       "? Enter your account number: 1001",
       "? Select an operation: Deposit",
       "? Enter the amount to deposit: 250",
@@ -172,7 +172,7 @@ const projects = [
   },
   {
     folder: "CLI Quiz System",
-    pkg: "aui-cli-quiz-system",
+    pkg: "quiz-system-cli-aui",
     title: "Quiz System",
     domain: "quiz",
     summary:
@@ -185,7 +185,7 @@ const projects = [
     ],
     keywords: ["quiz", "trivia", "education", "typescript"],
     demo: [
-      "$ npx aui-cli-quiz-system",
+      "$ npx quiz-system-cli-aui",
       "? Q1. What is the correct way to check if two values are not equal in TypeScript? a !== b",
       "✓ Q1: a !== b",
       "...",
@@ -194,7 +194,7 @@ const projects = [
   },
   {
     folder: "CLI Simple Calculator",
-    pkg: "aui-cli-simple-calculator",
+    pkg: "simple-calculator-cli-aui",
     title: "Simple Calculator",
     domain: "calculator",
     summary:
@@ -207,7 +207,7 @@ const projects = [
     ],
     keywords: ["calculator", "math", "arithmetic", "utility"],
     demo: [
-      "$ npx aui-cli-simple-calculator",
+      "$ npx simple-calculator-cli-aui",
       "? Enter the first number: 12",
       "? Enter the second number: 4",
       "? Select an operator: Division (÷)",
@@ -216,7 +216,7 @@ const projects = [
   },
   {
     folder: "CLI Student Managment System",
-    pkg: "aui-cli-student-management-system",
+    pkg: "student-management-system-cli-aui",
     title: "Student Management System",
     domain: "student",
     summary:
@@ -229,7 +229,7 @@ const projects = [
     ],
     keywords: ["students", "management", "education", "enrollment"],
     demo: [
-      "$ npx aui-cli-student-management-system",
+      "$ npx student-management-system-cli-aui",
       "? Choose an action: Enroll a student",
       "? Student name: Afaq",
       "? Select a course: JS (Rs. 4,000)",
@@ -243,7 +243,7 @@ const projects = [
   },
   {
     folder: "CLI ToDo List",
-    pkg: "aui-cli-todo-list",
+    pkg: "todo-list-cli-aui",
     title: "ToDo List",
     domain: "todo",
     summary:
@@ -256,7 +256,7 @@ const projects = [
     ],
     keywords: ["todo", "tasks", "productivity", "notes"],
     demo: [
-      "$ npx aui-cli-todo-list",
+      "$ npx todo-list-cli-aui",
       "? Select an operation: Add",
       "? Add an item to the list: Ship the production rewrite",
       "Added: Ship the production rewrite",
@@ -265,7 +265,7 @@ const projects = [
   },
   {
     folder: "CLI Word Counter",
-    pkg: "aui-cli-word-counter",
+    pkg: "word-counter-cli-aui",
     title: "Word Counter",
     domain: "word-counter",
     summary:
@@ -278,7 +278,7 @@ const projects = [
     ],
     keywords: ["words", "counter", "text", "analytics"],
     demo: [
-      "$ npx aui-cli-word-counter",
+      "$ npx word-counter-cli-aui",
       "? Enter the text you want to analyse: TypeScript makes JavaScript safer.",
       "--- Text report ---",
       "Words:                5",

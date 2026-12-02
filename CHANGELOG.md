@@ -29,6 +29,7 @@ packages.
 ### Changed
 
 - All packages bumped to `2.0.0`.
+- Package/bin naming standardized to `<name>-cli-aui` (e.g. `todo-list-cli-aui`).
 - Every CLI now validates input and reports actionable errors instead of
   crashing or exiting silently.
 - Calculator operators are a typed union with display symbols.
@@ -36,6 +37,7 @@ packages.
 - ATM and bank amounts are rounded to cents to avoid floating-point drift.
 - Student fee payments must match the outstanding balance exactly.
 - Adventure combat is fully deterministic when a random source is injected.
+- ToDo storage override env var renamed to `TODO_LIST_CLI_AUI_FILE`.
 
 ### Fixed
 

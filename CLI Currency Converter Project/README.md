@@ -1,8 +1,8 @@
 # Currency Converter
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-currency-converter?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-currency-converter)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-currency-converter?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-currency-converter)
-[![Node.js](https://img.shields.io/node/v/aui-cli-currency-converter?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/currency-converter-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/currency-converter-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/currency-converter-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/currency-converter-cli-aui)
+[![Node.js](https://img.shields.io/node/v/currency-converter-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-currency-converter
+npx currency-converter-cli-aui
 ```
 
 ```text
-$ npx aui-cli-currency-converter
+$ npx currency-converter-cli-aui
 ? Convert from: USD
 ? Convert to: PKR
 ? Enter the amount: 100
@@ -38,15 +38,15 @@ Rate: 1 USD = 280.0000 PKR
 ### Install globally
 
 ```bash
-npm install -g aui-cli-currency-converter
-aui-cli-currency-converter
+npm install -g currency-converter-cli-aui
+currency-converter-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-currency-converter
-npx aui-cli-currency-converter
+npm install currency-converter-cli-aui
+npx currency-converter-cli-aui
 ```
 
 ## Usage

@@ -47,7 +47,7 @@ body:
     attributes:
       label: Steps to reproduce
       placeholder: |
-        1. Run `npx aui-cli-...`
+        1. Run `npx <package-name>` (e.g. `npx todo-list-cli-aui`)
         2. Choose ...
         3. See error
     validations:

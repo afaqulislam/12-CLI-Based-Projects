@@ -1,8 +1,8 @@
 # OOP Campus
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-object-oriented-programming?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-object-oriented-programming)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-object-oriented-programming?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-object-oriented-programming)
-[![Node.js](https://img.shields.io/node/v/aui-cli-object-oriented-programming?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/object-oriented-programming-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/object-oriented-programming-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/object-oriented-programming-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/object-oriented-programming-cli-aui)
+[![Node.js](https://img.shields.io/node/v/object-oriented-programming-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-object-oriented-programming
+npx object-oriented-programming-cli-aui
 ```
 
 ```text
-$ npx aui-cli-object-oriented-programming
+$ npx object-oriented-programming-cli-aui
 ? Whom would you like to interact with? A student
 ? Enter the student's name: Afaq
 Hello, I am Afaq. Nice to meet you!
@@ -37,15 +37,15 @@ New student added. Campus size: 1.
 ### Install globally
 
 ```bash
-npm install -g aui-cli-object-oriented-programming
-aui-cli-object-oriented-programming
+npm install -g object-oriented-programming-cli-aui
+object-oriented-programming-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-object-oriented-programming
-npx aui-cli-object-oriented-programming
+npm install object-oriented-programming-cli-aui
+npx object-oriented-programming-cli-aui
 ```
 
 ## Usage

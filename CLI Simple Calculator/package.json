@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-simple-calculator",
+  "name": "simple-calculator-cli-aui",
   "version": "2.0.0",
-  "description": "A terminal calculator with add, subtract, multiply, divide and modulo operations, strong validation and division-by-zero protection. Run it with: npx aui-cli-simple-calculator",
+  "description": "A terminal calculator with add, subtract, multiply, divide and modulo operations, strong validation and division-by-zero protection. Run it with: npx simple-calculator-cli-aui",
   "keywords": [
     "cli",
     "command-line",

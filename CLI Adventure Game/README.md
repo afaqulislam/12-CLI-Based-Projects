@@ -1,8 +1,8 @@
 # Adventure Game
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-adventure-game?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-adventure-game)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-adventure-game?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-adventure-game)
-[![Node.js](https://img.shields.io/node/v/aui-cli-adventure-game?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/adventure-game-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/adventure-game-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/adventure-game-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/adventure-game-cli-aui)
+[![Node.js](https://img.shields.io/node/v/adventure-game-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-adventure-game
+npx adventure-game-cli-aui
 ```
 
 ```text
-$ npx aui-cli-adventure-game
+$ npx adventure-game-cli-aui
 ? Enter your hero's name: Afaq
 ? Choose your enemy: Skeleton — a rattling skeleton (60 HP, 15 damage)
 ? What will you do? Attack
@@ -39,15 +39,15 @@ Skeleton: [#########-----------] 26/60
 ### Install globally
 
 ```bash
-npm install -g aui-cli-adventure-game
-aui-cli-adventure-game
+npm install -g adventure-game-cli-aui
+adventure-game-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-adventure-game
-npx aui-cli-adventure-game
+npm install adventure-game-cli-aui
+npx adventure-game-cli-aui
 ```
 
 ## Usage

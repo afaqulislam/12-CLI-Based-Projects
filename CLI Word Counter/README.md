@@ -1,8 +1,8 @@
 # Word Counter
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-word-counter?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-word-counter)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-word-counter?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-word-counter)
-[![Node.js](https://img.shields.io/node/v/aui-cli-word-counter?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/word-counter-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/word-counter-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/word-counter-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/word-counter-cli-aui)
+[![Node.js](https://img.shields.io/node/v/word-counter-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-word-counter
+npx word-counter-cli-aui
 ```
 
 ```text
-$ npx aui-cli-word-counter
+$ npx word-counter-cli-aui
 ? Enter the text you want to analyse: TypeScript makes JavaScript safer.
 --- Text report ---
 Words:                5
@@ -41,15 +41,15 @@ Reading time:         2s
 ### Install globally
 
 ```bash
-npm install -g aui-cli-word-counter
-aui-cli-word-counter
+npm install -g word-counter-cli-aui
+word-counter-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-word-counter
-npx aui-cli-word-counter
+npm install word-counter-cli-aui
+npx word-counter-cli-aui
 ```
 
 ## Usage

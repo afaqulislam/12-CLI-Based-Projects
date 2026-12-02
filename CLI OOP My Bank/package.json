@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-oop-bank-app",
+  "name": "oop-bank-app-cli-aui",
   "version": "2.0.0",
-  "description": "An object-oriented bank app with customer accounts, deposits (including a service fee), withdrawals, balances and transaction history. Run it with: npx aui-cli-oop-bank-app",
+  "description": "An object-oriented bank app with customer accounts, deposits (including a service fee), withdrawals, balances and transaction history. Run it with: npx oop-bank-app-cli-aui",
   "keywords": [
     "cli",
     "command-line",

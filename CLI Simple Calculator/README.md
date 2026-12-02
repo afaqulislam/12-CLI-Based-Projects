@@ -1,8 +1,8 @@
 # Simple Calculator
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-simple-calculator?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-simple-calculator)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-simple-calculator?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-simple-calculator)
-[![Node.js](https://img.shields.io/node/v/aui-cli-simple-calculator?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/simple-calculator-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/simple-calculator-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/simple-calculator-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/simple-calculator-cli-aui)
+[![Node.js](https://img.shields.io/node/v/simple-calculator-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-simple-calculator
+npx simple-calculator-cli-aui
 ```
 
 ```text
-$ npx aui-cli-simple-calculator
+$ npx simple-calculator-cli-aui
 ? Enter the first number: 12
 ? Enter the second number: 4
 ? Select an operator: Division (÷)
@@ -37,15 +37,15 @@ $ npx aui-cli-simple-calculator
 ### Install globally
 
 ```bash
-npm install -g aui-cli-simple-calculator
-aui-cli-simple-calculator
+npm install -g simple-calculator-cli-aui
+simple-calculator-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-simple-calculator
-npx aui-cli-simple-calculator
+npm install simple-calculator-cli-aui
+npx simple-calculator-cli-aui
 ```
 
 ## Usage

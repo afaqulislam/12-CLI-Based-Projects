@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-countdown-timer",
+  "name": "countdown-timer-cli-aui",
   "version": "2.0.0",
-  "description": "A precise terminal countdown timer built on absolute timestamps so it never drifts, with validated input and clean exit handling. Run it with: npx aui-cli-countdown-timer",
+  "description": "A precise terminal countdown timer built on absolute timestamps so it never drifts, with validated input and clean exit handling. Run it with: npx countdown-timer-cli-aui",
   "keywords": [
     "cli",
     "command-line",

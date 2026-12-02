@@ -1,8 +1,8 @@
 # Quiz System
 
-[![npm version](https://img.shields.io/npm/v/aui-cli-quiz-system?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/aui-cli-quiz-system)
-[![npm downloads](https://img.shields.io/npm/dm/aui-cli-quiz-system?style=flat-square&logo=npm)](https://www.npmjs.com/package/aui-cli-quiz-system)
-[![Node.js](https://img.shields.io/node/v/aui-cli-quiz-system?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![npm version](https://img.shields.io/npm/v/quiz-system-cli-aui?style=flat-square&logo=npm&label=npm)](https://www.npmjs.com/package/quiz-system-cli-aui)
+[![npm downloads](https://img.shields.io/npm/dm/quiz-system-cli-aui?style=flat-square&logo=npm)](https://www.npmjs.com/package/quiz-system-cli-aui)
+[![Node.js](https://img.shields.io/node/v/quiz-system-cli-aui?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
 
@@ -23,11 +23,11 @@ TypeScript command-line applications by [Afaq Ul Islam](https://github.com/afaqu
 Run instantly with `npx`:
 
 ```bash
-npx aui-cli-quiz-system
+npx quiz-system-cli-aui
 ```
 
 ```text
-$ npx aui-cli-quiz-system
+$ npx quiz-system-cli-aui
 ? Q1. What is the correct way to check if two values are not equal in TypeScript? a !== b
 ✓ Q1: a !== b
 ...
@@ -37,15 +37,15 @@ Your score: 5/5 (100%)
 ### Install globally
 
 ```bash
-npm install -g aui-cli-quiz-system
-aui-cli-quiz-system
+npm install -g quiz-system-cli-aui
+quiz-system-cli-aui
 ```
 
 ### Install locally
 
 ```bash
-npm install aui-cli-quiz-system
-npx aui-cli-quiz-system
+npm install quiz-system-cli-aui
+npx quiz-system-cli-aui
 ```
 
 ## Usage

@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-number-gassing-game",
+  "name": "number-gassing-game-cli-aui",
   "version": "2.0.0",
-  "description": "A number guessing game with higher/lower feedback, a limited number of attempts and instant replay. Run it with: npx aui-cli-number-gassing-game",
+  "description": "A number guessing game with higher/lower feedback, a limited number of attempts and instant replay. Run it with: npx number-gassing-game-cli-aui",
   "keywords": [
     "cli",
     "command-line",

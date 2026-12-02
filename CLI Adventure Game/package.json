@@ -1,7 +1,7 @@
 {
-  "name": "aui-cli-adventure-game",
+  "name": "adventure-game-cli-aui",
   "version": "2.0.0",
-  "description": "A turn-based terminal adventure game where you battle skeletons, aliens and zombies, manage your health and try to survive. Run it with: npx aui-cli-adventure-game",
+  "description": "A turn-based terminal adventure game where you battle skeletons, aliens and zombies, manage your health and try to survive. Run it with: npx adventure-game-cli-aui",
   "keywords": [
     "cli",
     "command-line",
